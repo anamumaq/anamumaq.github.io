@@ -1,14 +1,13 @@
 github_users:
-  - torvalds
-  - alshedivat
+  - anamumaq
 
 repo_description_lines_max: 2
 
 github_repos:
-  - alshedivat/al-folio
-  - jekyll/jekyll
-  - twbs/bootstrap
-  - jquery/jquery
+  - anamumaq/esport_econometric
+  - anamumaq/financial_inclusion_pe
+  - anamumaq/escalinata_chat_consult
+  - anamumaq/escalinata_daily_report
   - FortAwesome/Font-Awesome
   - mathjax/MathJax
   - jpswalsh/academicons

@@ -2,26 +2,24 @@
 # Site settings
 # -----------------------------------------------------------------------------
 
-title: Anamumaq # the website title (if blank, full name will be used instead)
+title: Ana Muñoz Maquera # the website title (if blank, full name will be used instead)
 first_name: Ana
 middle_name: M.
 last_name: Muñoz Maquera
 contact_note: >
-  🇵🇪 From Peru · Based in Spain 🇪🇸 · Open to international opportunities.
+  ana.munozmaquera@gmail.com - +34 642783848
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
   Quantitative Data Scientist & MSc Student in Economics, Finance & Computing.
 footer_text: >
-  Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
-  Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
-  Photos from <a href="https://unsplash.com" target="_blank">Unsplash</a>.
-keywords: jekyll, jekyll-theme, academic-website, portfolio-website # add your own keywords or leave empty
-lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
-icon: ⚛️ # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
+  Created with love.
+keywords: modeling, prediction, data science, analytics, people analytics, researcher 
+lang: en
+icon: 💻
 apple_touch_icon: # image name in /assets/img/ (or a rooted path / absolute URL) used for iOS home-screen bookmarks; needs a real 180x180 PNG, since Safari ignores the emoji favicon above. Left empty, iOS falls back to a screenshot of the page.
 
 url: https://anamumaq.github.io # the base hostname & protocol for your site
 baseurl:  # the subpath of your site, e.g. /blog/. Leave blank for root
-last_updated: false # set to true if you want to display last updated in the footer
+last_updated: True # set to true if you want to display last updated in the footer
 impressum_path: # set to path to include impressum link in the footer, use the same path as permalink in a page, helps to conform with EU GDPR
 back_to_top: true # set to false to disable the back to top button
 
@@ -136,8 +134,8 @@ bing_site_verification: # out your bing-site-verification ID (Bing Webmaster)
 # Blog
 # -----------------------------------------------------------------------------
 
-blog_name: al-folio # blog_name will be displayed in your blog page
-blog_description: a simple whitespace theme for academics
+blog_name: Anamumaq Notes  # blog_name will be displayed in your blog page
+blog_description: Code and personal life notes
 permalink: /blog/:year/:title/
 lsi: false # produce an index for related posts
 
@@ -175,15 +173,15 @@ disqus_shortname: al-folio # put your disqus shortname
 # Optional: Set default categories and tags for posts from each source.
 external_sources:
   - name: medium.com
-    rss_url: https://medium.com/@al-folio/feed
+    rss_url: https://medium.com/anamumaq/feed
     categories: [external-posts]
     tags: [medium]
-  - name: Google Blog
+  - name: Anamumaq Blog
     posts:
-      - url: https://blog.google/technology/ai/google-gemini-update-flash-ai-assistant-io-2024/
-        published_date: 2024-05-14
+      - url: https://anamumaq.medium.com/volviendo-a-usar-un-reproductor-de-mp3-con-ayuda-de-python-65c864bdc984
+        published_date: 2026-04-05
     categories: [external-posts]
-    tags: [google]
+    tags: [mp3]
 
 # -----------------------------------------------------------------------------
 # Newsletter
@@ -251,6 +249,11 @@ exclude:
   - gems/
   - migrations/
   - vendor
+  ### proximamente
+  - about_einstein.md
+  - books.md
+  - plugins.md
+  - teaching.md
 keep_files:
   - CNAME
   - .nojekyll
