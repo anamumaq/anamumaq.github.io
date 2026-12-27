@@ -1,8 +1,6 @@
 # Anamumaq personal site
 
-![Status](https://img.shields.io/badge/Status-In%20Progress%20(WIP)-yellow)
-
-
+![Status](<https://img.shields.io/badge/Status-In%20Progress%20(WIP)-yellow>)
 
 ### License
 
