@@ -2,17 +2,16 @@
 layout: about
 title: about
 permalink: /
-subtitle: Econometrics · Applied Machine Learning · People & Business Analytic
+subtitle: Econometrics · Applied Machine Learning · People & Business Analytics
 
 profile:
   align: right
   image: prof_pic.jpg
-  image_circular: True # crops the image to make it circular
+  image_circular: true # crops the image to make it circular
   more_info: >
-    <p>🇵🇪 From Peru · Based in Spain 🇪🇸</p>
+    <p>From Peru | Based in Spain</p>
+    <p>Open to relocation</p>
     <p>ana.munozmaquera@gmail.com</p>
-    <p>Open to recolocation</p>
-
 #################################################
 ### agregar cuando se necesario #####
 
@@ -50,18 +49,67 @@ profile:
 # </style>
 ---
 
-I am a Peruvian **quantitative analyst** with an interdisciplinary background in Business Engineering, Econometrics, and Quantitative Methods, currently pursuing an **MSc in Economics, Finance & Computing (MECOFIN)** at the University of Huelva, Spain. I hold a **Master's degree in Quantitative Techniques** at the University of Granada and additional training in Business Analytics, Data Visualization, and Data Science.
+<div id="tsparticles" style="position: fixed; top: 0; left: 0; width: 100%; height: 100%; z-index: -1; pointer-events: none;"></div>
 
-My work bridges **econometrics, statistical modeling, machine learning, and data-driven decision-making**, with interests spanning academic research and real-world business applications.
+<script src="https://cdn.jsdelivr.net/npm/tsparticles@2/tsparticles.bundle.min.js"></script>
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+    tsParticles.load("tsparticles", {
+      fpsLimit: 60,
+      particles: {
+        number: { value: 45, density: { enable: true, area: 800 } },
+        color: { value: "#888888" },
+        links: {
+          enable: true,
+          color: "#888888",
+          distance: 130,
+          opacity: 0.25,
+          width: 1
+        },
+        move: { enable: true, speed: 1, outModes: { default: "bounce" } },
+        size: { value: { min: 1, max: 3 } },
+        opacity: { value: 0.35 }
+      },
+      interactivity: {
+        events: {
+          onHover: { enable: true, mode: "grab" },
+          resize: true
+        },
+        modes: {
+          grab: { distance: 140, links: { opacity: 0.5 } }
+        }
+      },
+      detectRetina: true
+    });
+  });
+</script>
 
-* **Research Interests:** Financial inclusion, applied machine learning, model transferability, demographic fairness, econometric modeling, and socioeconomic analysis. Currently exploring cross-country research using World Bank data.
+I am a Peruvian **quantitative analyst** with an interdisciplinary background in Business Engineering, Econometrics, and Quantitative Methods, currently pursuing an **MSc in Economics, Finance & Computing (MECOFIN)** at the University of Huelva, Spain. I hold a **Master's degree in Quantitative Techniques** from the University of Granada and additional training in Business Analytics, Data Visualization, and Data Science.
 
-* **Industry & Analytics:** Experience across fintech, people analytics, business intelligence, HR analytics, and business process automation, including employee turnover modeling and data pipeline development.
+My work bridges **econometrics, statistical modeling, machine learning, and data-driven decision-making**, combining academic research interests in financial inclusion, model transferability, demographic fairness, and socioeconomic analysis with industry experience in fintech, people analytics, business intelligence, and process automation. I work with Python, R, SQL, and business intelligence tools to develop analytical solutions, generate insights, and support evidence-based decisions. Beyond analytics, I enjoy participating in hackathons, sharing knowledge, and collaborating in international and multidisciplinary environments.
 
-* **Technical Skills:** Python, R, SQL, Excel, Tableau, Power BI, and Looker, with experience in statistical analysis, predictive modeling, and data visualization.
+<p style="font-size: 1.25rem; min-height: 2rem;">
+  Soy <span id="typed-role" style="color: var(--global-theme-color); font-weight: 600;"></span>
+</p>
 
-* **International Profile:** Originally from Peru 🇵🇪, I have pursued academic development in Spain 🇪🇸, including experiences in Granada and Huelva. I enjoy multicultural and multidisciplinary environments.
+<script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+    new Typed("#typed-role", {
+      strings: [
+        "Quantitative Data Scientist.",
+        "MSc Student in Economics, Finance and Computing.",
+        "People & Business Analytics",
+        "Data Scientist"
+      ],
+      typeSpeed: 45,
+      backSpeed: 25,
+      backDelay: 1800,
+      loop: true
+    });
+  });
+</script>
+   
 
-* **Knowledge Sharing:** Active participant in hackathons and volunteer speaker, passionate about continuous learning and knowledge exchange.
 
-I am driven by curiosity and the ambition to bridge **academic research and practical applications**, transforming data into meaningful insights and evidence-based decisions.
+
