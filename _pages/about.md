@@ -48,13 +48,12 @@ profile:
   document.addEventListener("DOMContentLoaded", function () {
     new Typed("#typed-role", {
       strings: [
-        "Quantitative Data Scientist.",
+        "Quantitative Data Scientist",
         "Econometrics",
         "Applied Machine Learning",
-        "People and Business Analytics",
-        "Data Scientist"
+        "People and Business Analytics"
       ],
-      typeSpeed: 45,
+      typeSpeed: 50,
       backSpeed: 25,
       backDelay: 1800,
       loop: true
@@ -118,15 +117,15 @@ profile:
   </div>
 </div>
 
-<h2 style="margin-top: 2.2rem; font-size: 1.4rem;">Beyond Data</h2>
+<h2 style="margin-top: 2.2rem; font-size: 1.7rem;">Beyond Data</h2>
 <div class="beyond-grid">
   <div class="beyond-card">
     <strong>Life Beyond the Desk</strong><br>
-    Swimming is a regular part of my life. I enjoy setting goals and seeing my progress over time. I also play football for fun and love travelling solo, discovering new cultures, embracing unexpected experiences, and stepping outside my comfort zone.
+    Swimming is a regular part of my life. I enjoy setting goals and seeing my progress over time. I also play football for fun and love travelling solo, embracing unexpected experiences, and stepping outside my comfort zone.
   </div>
   <div class="beyond-card">
     <strong>Community & Knowledge Sharing</strong><br>
-    I enjoy being part of tech communities, attending meetups, and connecting with people who share similar interests. From hackathons and volunteering as a speaker to sharing Data Science tips and personal experiences on TikTok, I love exchanging ideas, learning from others, and sharing what I learn along the way.
+    I enjoy being part of tech communities and connecting with people who share similar interests. From hackathons and volunteering as a speaker to sharing Data Science tips and personal experiences on TikTok.
   <!-- </div>
   <div class="beyond-card">
     <strong>Community</strong><br>

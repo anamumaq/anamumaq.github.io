@@ -140,6 +140,7 @@ cv:
         position: Volunteer Speaker
         location: Granada, Spain
         start_date: 2024
+        end_date: 2024
         summary: Volunteer speaker at PyData Granada.
         highlights:
           - "Delivered a talk at the PyData Granada 2024 conference."
@@ -148,6 +149,7 @@ cv:
         position: Data Visualization and Storytelling Teacher
         location: Lima, Peru
         start_date: 2023
+        end_date: 2023
         summary: Taught data visualization and storytelling workshops at Hack Space Association.
         highlights:
           - "Designed and delivered data visualization and storytelling courses."
@@ -156,6 +158,7 @@ cv:
         position: Basic Algebra Teacher
         location: Arequipa, Peru
         start_date: 2020
+        end_date: 2020
         summary: Taught basic algebra to students of Fe y Alegría school through the Ciberaula program.
         highlights:
           - "Taught basic algebra to students of Fe y Alegría school."
@@ -164,6 +167,7 @@ cv:
         position: Preincubation Program Mentor
         location: Lima, Peru
         start_date: 2020
+        end_date: 2020
         summary: Mentor in the Preincubation Program "Emprendamos Juntos" by Warmi Ventures.
         highlights:
           - "Mentored early-stage entrepreneurs in the Emprendamos Juntos preincubation program."   
@@ -207,8 +211,7 @@ cv:
           - scikit-learn
           - statsmodels
           - Streamlit
-          - FastAPI / Flask
-          - Plotly / Matplotlib / Seaborn
+          - Plotly / Seaborn / Altair
       - name: SQL & Databases
         level: Advanced
         icon: fa-solid fa-database
@@ -241,7 +244,6 @@ cv:
           - Git / GitHub
           - Docker
           - Linux (Ubuntu)
-          - n8n
           - GCP
 
 
