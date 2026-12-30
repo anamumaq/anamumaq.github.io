@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: Econometrics · Applied Machine Learning · People and Business Analytics
+#subtitle: Econometrics · Applied Machine Learning · People and Business Analytics
 
 profile:
   align: right
@@ -13,9 +13,6 @@ profile:
     <p>Open to relocation</p>
     <p>ana.munozmaquera@gmail.com</p>
 ---
-#################################################
-
-  
 
 <!-- <p style="font-size: 1.5rem; min-height: 2rem;">
   <span id="typed-role" style="color: var(--global-theme-color); font-weight: 600;"></span>
@@ -54,7 +51,7 @@ profile:
         "Quantitative Data Scientist.",
         "Econometrics",
         "Applied Machine Learning",
-        "People & Business Analytics",
+        "People and Business Analytics",
         "Data Scientist"
       ],
       typeSpeed: 45,
@@ -70,15 +67,21 @@ profile:
     I am a Peruvian <strong>quantitative analyst & data scientist</strong> with 6+ years of experience across fintech, people analytics, and business intelligence. Currently pursuing an <strong>MSc in Economics, Finance & Computing (MECOFIN)</strong> at the University of Huelva, Spain, I hold a Master's in Quantitative Techniques from the University of Granada.
   </p>
   <p>
-    My work bridges <strong>econometrics, applied machine learning, and data-driven decision-making</strong>—from financial inclusion research with World Bank data to employee turnover modeling and automated analytics pipelines.
+    My work bridges <strong>econometrics, applied machine learning, and scalable analytics </strong> from financial inclusion research with World Bank data to building variable compensation models for 5,000+ employees, anomaly-detection systems, and automated Python/SQL pipelines that cut manual effort by 80%
   </p>
 </div>
 
 <!-- Botones principales -->
 <div class="cta-buttons">
-  <a href="{{ '/projects/' | relative_url }}" class="cta-btn cta-btn-primary">View Projects</a>
+  <!-- <a href="{{ '/projects/' | relative_url }}" class="cta-btn cta-btn-primary">View Projects</a> -->
+  <a href="https://github.com/anamumaq" target="_blank" rel="noopener noreferrer" class="cta-btn cta-btn-primary">View Projects</a>
+
   <a href="{{ '/cv/' | relative_url }}" class="cta-btn cta-btn-outline">CV / Resume</a>
-  <a href="{{ '/blog/' | relative_url }}" class="cta-btn cta-btn-outline">Blog</a>
+
+  <!-- <a href="{{ '/blog/' | relative_url }}" class="cta-btn cta-btn-outline">Blog</a> -->
+  <a href="https://medium.com/@anamumaq" target="_blank" rel="noopener noreferrer" class="cta-btn cta-btn-outline">Blog</a>
+
+
 </div>
 
 <h2 style="margin-top: 2rem; font-size: 1.4rem;">Tech Stack</h2>
@@ -118,17 +121,17 @@ profile:
 <h2 style="margin-top: 2.2rem; font-size: 1.4rem;">Beyond Data</h2>
 <div class="beyond-grid">
   <div class="beyond-card">
-    <strong>Swimming & Football</strong><br>
-    Regular lap swimmer and 7-a-side football player.
+    <strong>Life Beyond the Desk</strong><br>
+    Swimming is a regular part of my life. I enjoy setting goals and seeing my progress over time. I also play football for fun and love travelling solo, discovering new cultures, embracing unexpected experiences, and stepping outside my comfort zone.
   </div>
   <div class="beyond-card">
-    <strong>Travel & Culture</strong><br>
-    From Peru to Granada and Huelva, always exploring new places.
-  </div>
+    <strong>Community & Knowledge Sharing</strong><br>
+    I enjoy being part of tech communities, attending meetups, and connecting with people who share similar interests. From hackathons and volunteering as a speaker to sharing Data Science tips and personal experiences on TikTok, I love exchanging ideas, learning from others, and sharing what I learn along the way.
+  <!-- </div>
   <div class="beyond-card">
     <strong>Community</strong><br>
     Volunteer speaker, hackathons, and sharing Data Science online.
-  </div>
+  </div> -->
 </div>
 
 <!-- Fondo de partículas -->
@@ -293,11 +296,6 @@ profile:
     border-top: 1px solid var(--global-divider-color);
   }
 </style>
-   
-I am a Peruvian **quantitative analyst** with an interdisciplinary background in Business Engineering, Econometrics, and Quantitative Methods, currently pursuing an **MSc in Economics, Finance & Computing (MECOFIN)** at the University of Huelva, Spain. I hold a **Master's degree in Quantitative Techniques** from the University of Granada and additional training in Business Analytics, Data Visualization, and Data Science.
-
-My work bridges **econometrics, statistical modeling, machine learning, and data-driven decision-making**, combining academic research interests in financial inclusion, model transferability, demographic fairness, and socioeconomic analysis with industry experience in fintech, people analytics, business intelligence, and process automation. I work with Python, R, SQL, and business intelligence tools to develop analytical solutions, generate insights, and support evidence-based decisions. Beyond analytics, I enjoy participating in hackathons, sharing knowledge, and collaborating in international and multidisciplinary environments.
-
 
 
 <div id="tsparticles" style="position: fixed; top: 0; left: 0; width: 100%; height: 100%; z-index: -1; pointer-events: none;"></div>
@@ -308,13 +306,13 @@ My work bridges **econometrics, statistical modeling, machine learning, and data
     tsParticles.load("tsparticles", {
       fpsLimit: 60,
       particles: {
-        number: { value: 45, density: { enable: true, area: 800 } },
+        number: { value: 80, density: { enable: true, area: 800 } },
         color: { value: "#888888" },
         links: {
           enable: true,
           color: "#888888",
           distance: 130,
-          opacity: 0.25,
+          opacity: 0.45,
           width: 1
         },
         move: { enable: true, speed: 1, outModes: { default: "bounce" } },
