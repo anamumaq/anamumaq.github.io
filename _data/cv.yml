@@ -4,8 +4,7 @@ cv:
   email: ana.munozmaquera@gmail.com
   location: Spain
   image: ""
-  summary: Quantitative Data Scientist & MSc Student in Economics, Finance & Computing
-
+  summary: Data Analytics Specialist with 6+ years of experience in the financial sector delivering projects in People Analytics and compensation, focused on validating and optimizing models through predictive analytics and scenario simulations aligned with business profitability and budget control. Combines quantitative analysis (SQL, Python, backtesting, and predictive modeling) with automated executive dashboards in Power BI to monitor spend in real time, detect budget variances, and present strategic scenarios to senior leadership 
   social_networks:
     - network: Tiktok
       username: anamumaq
@@ -15,14 +14,14 @@ cv:
       username: anamunozmaquera
 
   address:
-    city: Andalucia
+    #city: Andalucia
     region: Spain
 
   sections:
     Education:
       - institution: Universidad De Huelva
         location: Huelva, Spain
-        url: https://www.uhu.es/
+        url: https://www.uhu.es/mecofin/
         area: Economics, Finance and Computation
         studyType: Master
         start_date: 2026
@@ -35,6 +34,7 @@ cv:
 
       - institution: Universidad De Granada
         location: Granada, Spain
+        url: https://masteres.ugr.es/tecnicas-cuantitativas-empresas/
         area: Quantitative Techniques for Business Management
         studyType: Master
         start_date: 2023
@@ -45,6 +45,7 @@ cv:
       
       - institution: Universidad Peruana de Ciencias Aplicadas
         location: Peru
+        url: https://pregrado.upc.edu.pe/facultad-de-ingenieria/ingenieria-de-gestion-empresarial/
         area: Business Management Engineering 
         studyType: Grade
         start_date: 2013
@@ -138,13 +139,15 @@ cv:
       - company: PyData Granada
         position: Volunteer Speaker
         location: Granada, Spain
-        summary: Volunteer speaker at PyData Granada 2024.
+        start_date: 2024
+        summary: Volunteer speaker at PyData Granada.
         highlights:
           - "Delivered a talk at the PyData Granada 2024 conference."
 
       - company: Hack Space Association
         position: Data Visualization and Storytelling Teacher
         location: Lima, Peru
+        start_date: 2023
         summary: Taught data visualization and storytelling workshops at Hack Space Association.
         highlights:
           - "Designed and delivered data visualization and storytelling courses."
@@ -152,6 +155,7 @@ cv:
       - company: Ciberaula Compartamos Financiera
         position: Basic Algebra Teacher
         location: Arequipa, Peru
+        start_date: 2020
         summary: Taught basic algebra to students of Fe y Alegría school through the Ciberaula program.
         highlights:
           - "Taught basic algebra to students of Fe y Alegría school."
@@ -159,6 +163,7 @@ cv:
       - company: Warmi Ventures
         position: Preincubation Program Mentor
         location: Lima, Peru
+        start_date: 2020
         summary: Mentor in the Preincubation Program "Emprendamos Juntos" by Warmi Ventures.
         highlights:
           - "Mentored early-stage entrepreneurs in the Emprendamos Juntos preincubation program."   
@@ -193,19 +198,52 @@ cv:
         summary: Proposes an agile service design model for startups in the domestic work sector in Lima, Peru. The model emphasizes agility, low cost, and incremental iteration adapted from Scrum. Applied over three 30-day sprints, it improved customer satisfaction from 2.02 to 3.56 on the SERVPERF scale.   
 
     Skills:
-      - name: Pythom
+      - name: Python
+        level: Advanced
+        icon: fa-brands fa-python
+        keywords:
+          - pandas
+          - numpy
+          - scikit-learn
+          - statsmodels
+          - Streamlit
+          - FastAPI / Flask
+          - Plotly / Matplotlib / Seaborn
+      - name: SQL & Databases
+        level: Advanced
+        icon: fa-solid fa-database
+        keywords:
+          - PostgreSQL
+          - SQL Server
+          - SQLite
+          - Supabase
+      - name: Econometrics & Statistics
+        level: Advanced
+        icon: fa-solid fa-chart-line
+        keywords:
+          - R
+          - Stata
+          - MATLAB
+          - Panel Data
+          - Predictive Modeling
+      - name: BI & Visualization
+        level: Advanced
+        icon: fa-solid fa-chart-pie
+        keywords:
+          - Power BI (DAX, M)
+          - Tableau
+          - Looker Studio
+          - Excel
+      - name: Tools & Workflow
         level: Intermediate
-        # icon: fa-solid fa-hashtag
-        # keywords: "Quantum Mechanics, Quantum Computing, Quantum Information, Quantum Cryptography, Quantum Communication, Quantum Teleportation"
-      - name: SQL
-        level: Intermediate
-        # icon: fa-solid fa-hashtag
-      - name: Excel
-        level: Avanzado
-      - name: Dax - Power bi
-        level: Intermedio
-      - name: R
-        level: Intermedio
+        icon: fa-solid fa-gears
+        keywords:
+          - Git / GitHub
+          - Docker
+          - Linux (Ubuntu)
+          - n8n
+          - GCP
+
 
 
     Languages:
