@@ -8,8 +8,11 @@ linkedin_username: anamunozmaquera
 github_username: anamumaq
 kaggle_id: anamumaq
 medium_username: anamumaq
-tiktok_username: anamumaq
-# custom_social:
+#tiktok_username: anamumaq
+custom_social:
 #   logo: https://www.tiktok.com/favicon.ico
 #   title: TikTok
 #   url: https://www.tiktok.com/@anamumaq
+  logo: https://cdn.simpleicons.org/tiktok/ffffff
+  title: TikTok
+  url: https://www.tiktok.com/@anamumaq
